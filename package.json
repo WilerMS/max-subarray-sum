@@ -1,0 +1,7 @@
+{
+  "name": "actividad_1",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
